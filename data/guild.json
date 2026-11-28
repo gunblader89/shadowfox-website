@@ -3,7 +3,7 @@
   "faction": "alliance",
   "realm": "Blackmoore",
   "region": "eu",
-  "profileUrl": "https://raider.io/guilds/eu/blackmoore/ShadowFox",
+  "profileUrl": "https://raiderio.com/guilds/eu/blackmoore/ShadowFox",
   "raidProgression": {
     "tier-mn-1": {
       "summary": "5/9 M",
@@ -71,8 +71,8 @@
         "realm": 0
       },
       "mythic": {
-        "world": 6937,
-        "region": 2802,
+        "world": 6938,
+        "region": 2803,
         "realm": 105
       }
     },
@@ -105,8 +105,8 @@
         "realm": 101
       },
       "mythic": {
-        "world": 920,
-        "region": 488,
+        "world": 921,
+        "region": 489,
         "realm": 14
       }
     },
@@ -497,5 +497,5 @@
       "rank": 5
     }
   ],
-  "updatedAt": "2026-11-28T18:57:47.646Z"
+  "updatedAt": "2026-11-28T22:51:03.384Z"
 }
