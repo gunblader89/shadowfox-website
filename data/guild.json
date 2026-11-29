@@ -105,8 +105,8 @@
         "realm": 101
       },
       "mythic": {
-        "world": 924,
-        "region": 490,
+        "world": 926,
+        "region": 491,
         "realm": 14
       }
     },
@@ -128,9 +128,9 @@
       }
     }
   },
-  "memberCount": 121,
+  "memberCount": 120,
   "classCount": {
-    "undefined": 121
+    "undefined": 120
   },
   "members": [
     {
@@ -297,9 +297,6 @@
     },
     {
       "rank": 3
-    },
-    {
-      "rank": 5
     },
     {
       "rank": 6
@@ -497,5 +494,5 @@
       "rank": 5
     }
   ],
-  "updatedAt": "2026-11-29T14:17:09.495Z"
+  "updatedAt": "2026-11-29T19:14:41.004Z"
 }
