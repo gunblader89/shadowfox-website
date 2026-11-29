@@ -45,7 +45,7 @@
       "class": "Hunter",
       "spec": "Beast Mastery",
       "role": "DPS",
-      "ilvl": 335,
+      "ilvl": 334,
       "mplus": 3047,
       "weeklyRuns": 0,
       "missingEnchants": [],
@@ -73,7 +73,7 @@
       "class": "Monk",
       "spec": "Windwalker",
       "role": "DPS",
-      "ilvl": 333,
+      "ilvl": 332,
       "mplus": 3158,
       "weeklyRuns": 0,
       "missingEnchants": [],
@@ -334,7 +334,7 @@
       "class": "Druid",
       "spec": "Feral",
       "role": "DPS",
-      "ilvl": 335,
+      "ilvl": 334,
       "mplus": 3177,
       "weeklyRuns": 0,
       "missingEnchants": [
@@ -345,5 +345,5 @@
       "profileUrl": "https://raiderio.com/characters/eu/thrall/Moonlord"
     }
   ],
-  "updatedAt": "2026-11-28T22:51:26.004Z"
+  "updatedAt": "2026-11-29T03:54:49.439Z"
 }
