@@ -848,7 +848,7 @@
       "classId": 9
     }
   ],
-  "updatedAt": "2026-11-30T16:58:16.676Z",
+  "updatedAt": "2026-12-01T00:05:24.893Z",
   "weeklyKeys": [
     {
       "name": "Garódash",
@@ -894,6 +894,12 @@
     },
     {
       "name": "Miliim",
+      "realm": "blackmoore",
+      "runsThisWeek": 0,
+      "runs": []
+    },
+    {
+      "name": "Kiraja",
       "realm": "blackmoore",
       "runsThisWeek": 0,
       "runs": []

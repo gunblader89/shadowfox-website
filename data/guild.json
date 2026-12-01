@@ -105,8 +105,8 @@
         "realm": 101
       },
       "mythic": {
-        "world": 943,
-        "region": 503,
+        "world": 951,
+        "region": 511,
         "realm": 14
       }
     },
@@ -122,8 +122,8 @@
         "realm": 105
       },
       "mythic": {
-        "world": 4787,
-        "region": 2057,
+        "world": 4789,
+        "region": 2059,
         "realm": 68
       }
     }
@@ -494,5 +494,5 @@
       "rank": 5
     }
   ],
-  "updatedAt": "2026-11-30T16:57:48.859Z"
+  "updatedAt": "2026-12-01T00:04:57.990Z"
 }
