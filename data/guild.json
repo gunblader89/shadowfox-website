@@ -105,9 +105,9 @@
         "realm": 101
       },
       "mythic": {
-        "world": 960,
-        "region": 512,
-        "realm": 14
+        "world": 969,
+        "region": 519,
+        "realm": 15
       }
     },
     "the-venomous-abyss": {
@@ -122,8 +122,8 @@
         "realm": 105
       },
       "mythic": {
-        "world": 4791,
-        "region": 2059,
+        "world": 4794,
+        "region": 2061,
         "realm": 68
       }
     }
@@ -494,5 +494,5 @@
       "rank": 5
     }
   ],
-  "updatedAt": "2026-12-02T18:27:16.998Z"
+  "updatedAt": "2026-12-03T05:04:27.068Z"
 }
