@@ -83,7 +83,7 @@
         "realm": 91
       },
       "heroic": {
-        "world": 7882,
+        "world": 7883,
         "region": 3117,
         "realm": 113
       },
@@ -105,7 +105,7 @@
         "realm": 101
       },
       "mythic": {
-        "world": 984,
+        "world": 985,
         "region": 525,
         "realm": 15
       }
@@ -494,5 +494,5 @@
       "rank": 5
     }
   ],
-  "updatedAt": "2026-12-04T11:39:11.966Z"
+  "updatedAt": "2026-12-04T19:43:17.262Z"
 }
